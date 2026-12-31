@@ -16,4 +16,3 @@ Minecraft 1.20.1 draws titles and action bar messages inline. This port adjusts 
 
 Build with JDK 21 and Gradle 8.14.3 using gradle build. Output in build/libs targets Java 17.
 
-AI tools assisted with porting, testing, icon design and documentation.
